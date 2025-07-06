@@ -11,7 +11,7 @@ The core of AIChat is Chat-REPL.
     * Press `ctrl+o` to edit buffer with an external editor (recommend).
     * Paste multi-line text (requires terminal support for bracketed paste).
     * Type `:::` to start multi-line editing, type `:::` to finish it.
-    * Use hotkey `{ctrl,shift,alt}+enter` to insert a newline directly.
+    * Use hotkey `{ctrl,shift,alt}+enter` or `ctrl+j` to insert a newline directly.
 - **History Search:** Press `ctrl+r` to search the history. Use `↑↓` to to navigate through the history.
 - **Configurable Keybinding:** Emacs-style bindings and basic VI-style.
 - **[Custom REPL Prompt](https://github.com/sigoden/aichat/wiki/Custom-REPL-Prompt):** Display information about the current context in the prompt. 

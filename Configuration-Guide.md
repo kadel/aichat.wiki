@@ -138,13 +138,13 @@ document_loaders:
 
 See [RAG-Guide](https://github.com/sigoden/aichat/wiki/RAG-Guide) for more details.
 
-## Apperence
+## Appearance
 
 These configurations mainly affect the appearance.
 
 ```yaml
 highlight: true                  # Controls syntax highlighting
-light_theme: false               # Activates a light color theme when true. env: AICHAT_LIGHT_THEME
+theme: null                      # Color theme (possible value: dark/light)
 # Custom REPL prompt, see https://github.com/sigoden/aichat/wiki/Custom-REPL-Prompt for more details
 left_prompt: '...'
 right_prompt: '...'

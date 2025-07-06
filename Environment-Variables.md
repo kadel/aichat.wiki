@@ -34,7 +34,7 @@ rag_chunk_size: null              # env: AICHAT_rag_chunk_size
 rag_chunk_overlap: null           # env: AICHAT_rag_chunk_overlap
 
 highlight: true                   # env: AICHAT_HIGHLIGHT
-light_theme: false                # env: AICHAT_LIGHT_THEME
+theme: null                       # env: AICHAT_THEME
 
 serve_addr: 17.0.0.1:8000         # env: AICHAT_SERVE_ADDR
 user_agent: null                  # env: AICHAT_USER_AGENT
